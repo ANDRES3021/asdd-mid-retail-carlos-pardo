@@ -40,7 +40,7 @@ Reglas obligatorias para el agente:
 
 1. **La documentación es la fuente de verdad.** Antes de implementar, lee los documentos relevantes de `docs/`.
 2. **No inventar.** Si un requisito, regla de negocio, cifra o dato no está documentado, pregunta. No lo supongas.
-3. **Distinguir supuestos validados de no validados.** Solo usa como hecho lo que figure como validado en `docs/requisitos/supuestos.md`. Mientras ese archivo no exista, nada está validado: las dudas están al final de `RF.md` y `RNF.md`.
+3. **Distinguir supuestos validados de no validados.** Solo usa como hecho lo que figure como validado en `docs/requisitos/supuestos.md`. Por ahora ninguno está validado.
 4. **No renumerar requisitos.** Los IDs (CAP, RF, RNF, RES, ENT, HU) son permanentes. Los nuevos se añaden al final.
 5. **Trazabilidad.** Todo cambio de código debe rastrearse a un requisito. Referencia el ID en el commit o en el test.
 6. **No salir del alcance.** No agregues funcionalidades ni dependencias que no estén especificadas.
@@ -66,7 +66,7 @@ Condiciones externas ya definidas:
 - El sistema de auditoría no existe en desarrollo y debe simularse.
 - La dirección del banco cambia según el ambiente, para poder usar un simulador en desarrollo.
 
-Puntos abiertos que no se deben decidir por cuenta propia (lista completa al final de `RF.md` y `RNF.md`):
+Puntos abiertos que no se deben decidir por cuenta propia (lista completa en `docs/requisitos/supuestos.md`; las cifras por pedir al negocio, al final de `RNF.md`):
 - Cómo compra el cliente en línea: el objetivo lo menciona, pero ninguna CAP lo describe.
 - Cómo usa el cliente una oferta de crédito que llega con la venta ya confirmada (CAP-08).
 - Qué datos del cliente se envían al banco y si debe autorizarlo (CAP-08). No implementar el envío sin esta respuesta.
@@ -77,14 +77,14 @@ Puntos abiertos que no se deben decidir por cuenta propia (lista completa al fin
 
 | Archivo / carpeta | Qué es | Cuándo usarlo | Estado |
 |---|---|---|---|
-| `README.md` | Presentación del repositorio y dominio asignado | Para saber de qué trata el proyecto | Pendiente |
+| `README.md` | Presentación del repositorio y dominio asignado | Para saber de qué trata el proyecto | Creado |
 | `CLAUDE.md` | Contexto permanente del agente (este archivo) | Al inicio de cada sesión | Creado |
 | `docs/requisitos/RF.md` | Requisitos funcionales (RF-01 a RF-83) derivados de las CAP | Antes de implementar una funcionalidad | Creado |
 | `docs/requisitos/RNF.md` | Requisitos no funcionales medibles (RNF-01 a RNF-29) | Rendimiento, seguridad, concurrencia, auditoría | Creado |
 | `docs/requisitos/glosario.md` | Términos del dominio | Para usar el vocabulario correcto | Creado |
 | `docs/requisitos/supuestos.md` | Dudas y supuestos por CAP | Antes de apoyarte en una suposición | Creado |
-| `docs/guia-delegacion.md` | Qué se delega, qué se verifica y qué no se delega | Antes de asignar trabajo al agente | Pendiente |
-| `docs/bitacora/semana-01.md` | Bitácora de delegación y afirmaciones del agente contrastadas | Para registrar qué se delegó, cómo se verificó y qué se corrigió | Pendiente |
+| `docs/guia-delegacion.md` | Qué se delega, qué se verifica y qué no se delega | Antes de asignar trabajo al agente | Creado |
+| `docs/bitacora/semana-01.md` | Bitácora de delegación y afirmaciones del agente contrastadas | Para registrar qué se delegó, cómo se verificó y qué se corrigió | Creado |
 
 Cifras del negocio (no cambiarlas; detalle en `RNF.md`):
 al menos 1.000.000 de registros entre productos, ventas y clientes; 500 usuarios simultáneos en catálogo e inventario sin degradación; 95 % de lecturas en menos de 300 ms; bancos en menos de 500 ms con 100 solicitudes por segundo; espera máxima de 2 segundos por un banco durante la venta; compatibilidad con celular, tableta y escritorio.
@@ -93,10 +93,9 @@ al menos 1.000.000 de registros entre productos, ventas y clientes; 500 usuarios
 
 - **Fase actual:** análisis y especificación (Formación Mid Level ASDD, Semana 1). Todavía no se escribe código.
 - **Especificación base:** documento "Dominio de partida: Retail · ShopCore" (10 capacidades, 5 actores, 4 sistemas externos contando a los bancos aliados).
-- **Hecho:** RF y RNF redactados, pendientes de las respuestas del negocio.
+- **Hecho:** los ocho entregables de la semana 1: README, `CLAUDE.md`, RF, RNF, glosario, supuestos, guía de delegación y bitácora. Los supuestos y las preguntas abiertas esperan respuesta del negocio.
 - **Implementado:** nada todavía.
 - **Falta:**
-  - Los documentos marcados como pendientes en la sección 4
   - Historias de usuario y modelo de dominio
   - Diseño e implementación
   - Simulación del sistema de auditoría, del banco aliado y de los servicios de correo y mensajería
