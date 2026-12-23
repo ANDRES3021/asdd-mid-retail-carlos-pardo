@@ -134,6 +134,7 @@ Reglas:
 - Descripción en español, en imperativo, en minúscula y sin punto final.
 - Un commit por cambio lógico.
 - Referenciar el requisito cuando aplique.
+- Sin coautoría del agente: ningún commit lleva `Co-Authored-By` de Claude ni otra atribución a una IA. El autor es solo el aprendiz.
 
 Ejemplos:
 - `docs(requisitos): agrega RF de CAP-03 venta en punto de pago`
