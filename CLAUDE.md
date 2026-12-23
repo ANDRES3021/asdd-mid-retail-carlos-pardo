@@ -81,8 +81,8 @@ Puntos abiertos que no se deben decidir por cuenta propia (lista completa al fin
 | `CLAUDE.md` | Contexto permanente del agente (este archivo) | Al inicio de cada sesión | Creado |
 | `docs/requisitos/RF.md` | Requisitos funcionales (RF-01 a RF-83) derivados de las CAP | Antes de implementar una funcionalidad | Creado |
 | `docs/requisitos/RNF.md` | Requisitos no funcionales medibles (RNF-01 a RNF-29) | Rendimiento, seguridad, concurrencia, auditoría | Creado |
-| `docs/requisitos/glosario.md` | Términos del dominio | Para usar el vocabulario correcto | Pendiente |
-| `docs/requisitos/supuestos.md` | Dudas y supuestos por CAP | Antes de apoyarte en una suposición | Pendiente |
+| `docs/requisitos/glosario.md` | Términos del dominio | Para usar el vocabulario correcto | Creado |
+| `docs/requisitos/supuestos.md` | Dudas y supuestos por CAP | Antes de apoyarte en una suposición | Creado |
 | `docs/guia-delegacion.md` | Qué se delega, qué se verifica y qué no se delega | Antes de asignar trabajo al agente | Pendiente |
 | `docs/bitacora/semana-01.md` | Bitácora de delegación y afirmaciones del agente contrastadas | Para registrar qué se delegó, cómo se verificó y qué se corrigió | Pendiente |
 
